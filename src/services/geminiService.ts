@@ -53,7 +53,7 @@ export const tryInitGeminiOnServer = async (): Promise<boolean> => {
     // Dynamically import the SDK so bundlers don't include it in the browser bundle.
     const mod = await import("@google/genai");
     const { GoogleGenAI } = mod as { GoogleGenAI: GoogleGenAIConstructor };
-    const ai = new GoogleGenAI("AIzaSyC8OmARf49Sx7bNSBGFPNBPBVBUafc3GOs");
+    const ai = new GoogleGenAI("<Your Key>");
     chatSession = ai.chats.create({
       model: "gemini-2.5-flash",
       config: {

@@ -16,7 +16,7 @@ export const sendAppointmentEmail = async (data: AppointmentData, doctorName: st
   // These are loaded from your .env file via vite.config.ts
   const serviceId = 'service_aigisyn';
   const templateId = 'template_zlctv5s';
-  const publicKey = 'rUqDJcxOas7AUyQF4';
+  const publicKey = '<Your Key>';
   const hospitalEmail = 'ayush.shyam@gmail.com';
  
   alert(data.email);
